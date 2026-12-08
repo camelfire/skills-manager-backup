@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61288743-1c02-4730-86b5-9a1b9f71b889",
+  "path": "recall",
+  "path_key": "recall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\recall",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5442bacb-2bfb-46ae-8d11-f8db5d071da0",
+  "path": "algorithmic-art",
+  "path_key": "algorithmic-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\algorithmic-art",
+    "branch": null
+  }
+}

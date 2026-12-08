@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b64d700-ea66-42c1-9dbd-b7454ab7a02c",
+  "path": "why",
+  "path_key": "why",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\why",
+    "branch": null
+  }
+}

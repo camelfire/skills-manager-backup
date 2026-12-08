@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "93820ee2-f412-45e4-b074-37f941b41979",
+  "path": "wayfinder",
+  "path_key": "wayfinder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\engineering\\wayfinder",
+    "branch": null
+  }
+}

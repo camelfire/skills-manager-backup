@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "502cb490-50aa-44b6-8bbc-63d5ecb046a3",
+  "path": "statechart",
+  "path_key": "statechart",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\statechart",
+    "branch": null
+  }
+}

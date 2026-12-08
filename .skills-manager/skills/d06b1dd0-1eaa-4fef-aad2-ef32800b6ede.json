@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d06b1dd0-1eaa-4fef-aad2-ef32800b6ede",
+  "path": "internal-comms",
+  "path_key": "internal-comms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\internal-comms",
+    "branch": null
+  }
+}

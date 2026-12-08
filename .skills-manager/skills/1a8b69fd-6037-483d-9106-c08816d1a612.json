@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1a8b69fd-6037-483d-9106-c08816d1a612",
+  "path": "web-artifacts-builder",
+  "path_key": "web-artifacts-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\web-artifacts-builder",
+    "branch": null
+  }
+}

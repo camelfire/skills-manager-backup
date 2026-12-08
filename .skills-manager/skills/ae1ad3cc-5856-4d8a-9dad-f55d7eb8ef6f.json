@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae1ad3cc-5856-4d8a-9dad-f55d7eb8ef6f",
+  "path": "blast-radius",
+  "path_key": "blast-radius",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\blast-radius",
+    "branch": null
+  }
+}

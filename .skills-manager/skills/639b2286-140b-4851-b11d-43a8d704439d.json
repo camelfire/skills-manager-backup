@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "639b2286-140b-4851-b11d-43a8d704439d",
+  "path": "teach",
+  "path_key": "teach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\productivity\\teach",
+    "branch": null
+  }
+}

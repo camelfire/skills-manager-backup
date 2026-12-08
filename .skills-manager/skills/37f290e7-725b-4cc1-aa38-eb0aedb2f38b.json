@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37f290e7-725b-4cc1-aa38-eb0aedb2f38b",
+  "path": "create-verification-skill",
+  "path_key": "create-verification-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\create-verification-skill",
+    "branch": null
+  }
+}

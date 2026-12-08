@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fcdb275-9bed-4dbb-a233-be252d629555",
+  "path": "using-superpowers",
+  "path_key": "using-superpowers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers",
+    "subpath": "skills\\using-superpowers",
+    "branch": null
+  }
+}

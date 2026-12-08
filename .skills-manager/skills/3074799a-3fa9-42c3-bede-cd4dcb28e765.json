@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3074799a-3fa9-42c3-bede-cd4dcb28e765",
+  "path": "webapp-testing",
+  "path_key": "webapp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\webapp-testing",
+    "branch": null
+  }
+}

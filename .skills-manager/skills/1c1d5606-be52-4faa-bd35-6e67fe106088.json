@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c1d5606-be52-4faa-bd35-6e67fe106088",
+  "path": "principle-outcome-oriented-execution",
+  "path_key": "principle-outcome-oriented-execution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-outcome-oriented-execution",
+    "branch": null
+  }
+}

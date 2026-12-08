@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7218a99c-9e92-4119-a6d9-023cda66d84d",
+  "path": "theme-factory",
+  "path_key": "theme-factory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\theme-factory",
+    "branch": null
+  }
+}

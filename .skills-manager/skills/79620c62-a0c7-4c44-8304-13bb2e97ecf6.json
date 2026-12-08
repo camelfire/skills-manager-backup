@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79620c62-a0c7-4c44-8304-13bb2e97ecf6",
+  "path": "tdd-2",
+  "path_key": "tdd-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\tdd",
+    "branch": null
+  }
+}

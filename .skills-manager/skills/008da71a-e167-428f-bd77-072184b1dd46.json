@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "008da71a-e167-428f-bd77-072184b1dd46",
+  "path": "canvas-design",
+  "path_key": "canvas-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\canvas-design",
+    "branch": null
+  }
+}

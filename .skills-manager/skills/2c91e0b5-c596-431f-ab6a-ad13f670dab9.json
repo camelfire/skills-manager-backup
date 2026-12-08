@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c91e0b5-c596-431f-ab6a-ad13f670dab9",
+  "path": "skills",
+  "path_key": "skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills.git",
+    "subpath": "skills",
+    "branch": null
+  }
+}

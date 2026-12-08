@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57ac7125-4f63-4fcb-9329-124107e08a9f",
+  "path": "figure-it-out",
+  "path_key": "figure-it-out",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\figure-it-out",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "831abd62-a887-429d-a926-cec5fe89eeb5",
+  "path": "chief-of-staff",
+  "path_key": "chief-of-staff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\in-progress\\chief-of-staff",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad048a38-88e0-43b7-ba86-b1b382d9ed0e",
+  "path": "swarm",
+  "path_key": "swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\swarm",
+    "branch": null
+  }
+}

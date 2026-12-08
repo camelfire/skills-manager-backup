@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d147a137-9917-4582-8af4-a19a9b871f03",
+  "path": "pptx",
+  "path_key": "pptx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\pptx",
+    "branch": null
+  }
+}

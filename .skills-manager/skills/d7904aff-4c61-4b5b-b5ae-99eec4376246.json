@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7904aff-4c61-4b5b-b5ae-99eec4376246",
+  "path": "verification-before-completion",
+  "path_key": "verification-before-completion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers",
+    "subpath": "skills\\verification-before-completion",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d8328bb-ec52-48ba-b2bb-bb1f8567848a",
+  "path": "triage",
+  "path_key": "triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\engineering\\triage",
+    "branch": null
+  }
+}

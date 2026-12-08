@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1a6da1f-457b-43e8-9915-c1420ff7ef04",
+  "path": "mcp-builder",
+  "path_key": "mcp-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\mcp-builder",
+    "branch": null
+  }
+}

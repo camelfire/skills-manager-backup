@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27d9e7d9-dda3-4652-ad1a-166867142c2d",
+  "path": "automate-me",
+  "path_key": "automate-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\automate-me",
+    "branch": null
+  }
+}

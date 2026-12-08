@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "021750df-94c6-49c3-90ee-f2bc484033a1",
+  "path": "brand-guidelines",
+  "path_key": "brand-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\brand-guidelines",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29bd084d-e47b-415e-a128-86bf3283fd09",
+  "path": "principle-attack-the-premise",
+  "path_key": "principle-attack-the-premise",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-attack-the-premise",
+    "branch": null
+  }
+}

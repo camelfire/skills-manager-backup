@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cd45b30-becf-49a1-b637-ef08280243c4",
+  "path": "principle-make-operations-idempotent",
+  "path_key": "principle-make-operations-idempotent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\principle-make-operations-idempotent",
+    "branch": null
+  }
+}

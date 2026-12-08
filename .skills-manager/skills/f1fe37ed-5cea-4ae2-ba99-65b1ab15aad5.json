@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1fe37ed-5cea-4ae2-ba99-65b1ab15aad5",
+  "path": "academy-guide",
+  "path_key": "academy-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\academy-guide",
+    "branch": null
+  }
+}

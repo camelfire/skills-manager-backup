@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f16e9fb-e803-4c90-81c2-01c924437403",
+  "path": "discernment-nudge",
+  "path_key": "discernment-nudge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\discernment-nudge",
+    "branch": null
+  }
+}

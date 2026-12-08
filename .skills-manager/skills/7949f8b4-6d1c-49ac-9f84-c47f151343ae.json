@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7949f8b4-6d1c-49ac-9f84-c47f151343ae",
+  "path": "no-comments",
+  "path_key": "no-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\no-comments",
+    "branch": null
+  }
+}

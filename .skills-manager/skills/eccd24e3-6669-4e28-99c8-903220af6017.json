@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eccd24e3-6669-4e28-99c8-903220af6017",
+  "path": "wait-what",
+  "path_key": "wait-what",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills",
+    "subpath": "skills\\productivity\\wait-what",
+    "branch": null
+  }
+}

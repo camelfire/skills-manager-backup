@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "485e8307-5177-40ad-9873-24a4b195ac03",
+  "path": "xlsx",
+  "path_key": "xlsx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\xlsx",
+    "branch": null
+  }
+}

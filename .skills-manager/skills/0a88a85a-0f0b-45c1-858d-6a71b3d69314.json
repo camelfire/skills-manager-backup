@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a88a85a-0f0b-45c1-858d-6a71b3d69314",
+  "path": "create-formal-verification-skill",
+  "path_key": "create-formal-verification-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/backnotprop/pstack",
+    "subpath": "skills\\create-formal-verification-skill",
+    "branch": null
+  }
+}

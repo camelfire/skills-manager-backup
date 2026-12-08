@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39b4139b-2f56-4235-be12-3d83fbfba9d2",
+  "path": "claude-api",
+  "path_key": "claude-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/anthropics/skills",
+    "subpath": "skills\\claude-api",
+    "branch": null
+  }
+}
